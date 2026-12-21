@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Tripora",
+    "slug": "tripora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/tripora-icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.tripora.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/tripora-icon.png",
+        "backgroundColor": "#244C3B"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "app.tripora.mobile"
+    },
+    "web": {
+      "favicon": "./assets/tripora-icon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-sharing",
+      "expo-router",
+      "expo-notifications",
+      "expo-font"
+    ],
+    "scheme": "tripora"
+  }
+}

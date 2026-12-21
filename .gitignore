@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+.expo-starter-git/
+dist/
+.env
+.env.*
+!.env.example
+.neon
+.vercel/
+*.tsbuildinfo
+*.log
+prompt.txt
+artifacts/
+native-export/
+.claude/

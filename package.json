@@ -1,0 +1,13 @@
+{
+  "name": "tripora-workspace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm --prefix mobile start",
+    "web": "npm --prefix mobile run web",
+    "test": "npm --prefix mobile test",
+    "check": "npm --prefix mobile run typecheck && npm --prefix mobile run lint",
+    "db:migrate": "node --env-file=.env.local backend/migrate.mjs"
+  },
+  "dependencies": { "pg": "^8.16.3" }
+}
