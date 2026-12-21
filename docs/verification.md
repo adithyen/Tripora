@@ -6,6 +6,10 @@ Inventory tests cover actual-versus-planned quantities; partial packing; the eig
 
 Commands and current results are recorded in the implementation handoff. Native JavaScript export is a compile check, not a signed APK or physical-device test.
 
+Latest automated checks: 21/21 inventory tests, TypeScript and lint pass; Expo Doctor 20/20 checks; npm audit reports no vulnerabilities. Android, iOS and web JavaScript exports succeeded. The Neon development migration was applied and rerun successfully to verify idempotency.
+
+The GitHub credential cannot create Actions workflows. `docs/github-actions-checks.yml` is the ready-to-use workflow template; move it to `.github/workflows/checks.yml` using a credential with workflow permission to enable CI.
+
 ## Browser workflow exercised
 
 At a 390 × 844 viewport:

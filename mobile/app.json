@@ -26,10 +26,24 @@
     "plugins": [
       "expo-sqlite",
       "expo-sharing",
-      "expo-router",
       "expo-notifications",
-      "expo-font"
+      "expo-font",
+      [
+        "expo-router",
+        {
+          "asyncRoutes": false
+        }
+      ]
     ],
-    "scheme": "tripora"
+    "scheme": "tripora",
+    "extra": {
+      "router": {
+        "asyncRoutes": false
+      },
+      "eas": {
+        "projectId": "40238ac2-0ed9-48e6-87f3-8fe5c58603df"
+      }
+    },
+    "owner": "adithyen"
   }
 }
